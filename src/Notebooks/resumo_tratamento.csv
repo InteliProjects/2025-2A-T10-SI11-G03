@@ -1,0 +1,14 @@
+variavel,regra,alterados
+CEP_EMP,coerce_int,8698386
+CEP_EMP,len!=8,0
+CEP_EMP,placeholder_0,8698386
+CEP_OBRA,coerce_int,3423295
+CEP_OBRA,len!=8,0
+CEP_OBRA,placeholder_0,3423300
+CEP_PROF,coerce_int,6569
+CEP_PROF,len!=8,0
+CEP_PROF,placeholder_0,6569
+CREASP,id_abs_fix,0
+NR_ART,id_abs_fix,0
+NR_EMP,floor_min_1,8695598
+VL_PAGO,"placeholder_[0.0, 1.0]",2248797
